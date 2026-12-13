@@ -1,0 +1,18 @@
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variables d'environnement / secrets
+.env
+
+# Dossiers éditeurs / système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
